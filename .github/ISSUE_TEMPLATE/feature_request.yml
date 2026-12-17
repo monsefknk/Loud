@@ -1,0 +1,14 @@
+name: Feature request
+description: Suggest an idea for Loud
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What annoyance would this fix?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Loud to do?
