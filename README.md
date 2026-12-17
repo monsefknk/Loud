@@ -42,7 +42,13 @@ Loud answers all three in a fraction of a second, from the command line.
 
 ## Install
 
-Download `loud-macos-universal.tar.gz` from the [latest release](https://github.com/monsefknk/Loud/releases/latest), then:
+With [Homebrew](https://brew.sh):
+
+```bash
+brew install monsefknk/tap/loud
+```
+
+Or download `loud-macos-universal.tar.gz` from the [latest release](https://github.com/monsefknk/Loud/releases/latest), then:
 
 ```bash
 tar -xzf loud-macos-universal.tar.gz
@@ -148,7 +154,7 @@ Needs macOS 13 or later and Xcode 16 or later. `swift test` runs the 21 tests in
 
 ## Roadmap
 
-- [ ] A Homebrew tap
+- [x] A Homebrew tap: `brew install monsefknk/tap/loud`
 - [ ] `loud fix`: apply the gain, with a true-peak limiter, to reach a target
 - [ ] A loudness-over-time graph in the terminal
 - [ ] Dialogue-gated loudness, for film and TV deliverables
