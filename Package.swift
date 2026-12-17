@@ -4,9 +4,10 @@ import PackageDescription
 let package = Package(
     name: "Loud",
     platforms: [.macOS(.v13)],
-    products: [.library(name: "LoudKit", targets: ["LoudKit"])],
+    products: [.executable(name: "loud", targets: ["loud"])],
     targets: [
         .target(name: "LoudKit"),
+        .executableTarget(name: "loud", dependencies: ["LoudKit"]),
         .testTarget(name: "LoudKitTests", dependencies: ["LoudKit"]),
     ]
 )
